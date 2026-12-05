@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ha">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="GETSO MEDIA NEWS — Labarai cikin Hausa da English.">
+<title>GETSO MEDIA NEWS</title>
+<style>
+:root{--red:#e32636;--blue:#1456a0;--ink:#111827;--muted:#64748b;--paper:#f4f6fa;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink)}
+a{color:inherit;text-decoration:none}.top{background:#101827;color:#fff;padding:8px 5%;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;border-bottom:4px solid var(--red);padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.logo{background:linear-gradient(135deg,var(--red) 0 48%,var(--blue) 48%);color:white;font-weight:900;font-size:20px;padding:13px;border-radius:8px;letter-spacing:-1px}
+.brand h1{font-size:clamp(20px,3vw,30px);margin:0;font-weight:900}.brand small{color:var(--muted);letter-spacing:2px;font-weight:bold}
+.actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}button,.btn{border:0;border-radius:7px;padding:10px 14px;font-weight:bold;cursor:pointer}.primary{background:var(--red);color:#fff}.blue{background:var(--blue);color:#fff}.light{background:#e8eef7;color:#183b65}
+nav{background:var(--blue);color:#fff;padding:0 5%;display:flex;gap:0;overflow:auto;white-space:nowrap}nav a{padding:14px 16px;font-size:14px;font-weight:bold}nav a:hover{background:var(--red)}
+.wrap{width:min(1120px,92%);margin:24px auto}.breaking{background:var(--red);color:#fff;padding:11px 15px;border-radius:7px;display:flex;gap:12px;align-items:center;margin-bottom:20px}.breaking strong{background:#fff;color:var(--red);padding:5px 8px;border-radius:4px;white-space:nowrap}
+.layout{display:grid;grid-template-columns:1.7fr 1fr;gap:20px}.hero{background:#111827;color:#fff;border-radius:12px;overflow:hidden;min-height:310px;display:flex;flex-direction:column;justify-content:end;padding:26px;background-image:linear-gradient(0deg,rgba(0,0,0,.88),rgba(0,0,0,.05)),linear-gradient(135deg,#1456a0,#e32636)}
+.tag{display:inline-block;background:var(--red);color:white;padding:5px 9px;border-radius:4px;font-size:12px;font-weight:bold;width:max-content}.hero h2{font-size:clamp(25px,4vw,38px);margin:12px 0}.hero p{color:#e5e7eb;line-height:1.5;margin:0}
+.side{display:grid;gap:12px}.mini{background:#fff;border-radius:9px;padding:17px;border-left:4px solid var(--blue)}.mini h3{margin:8px 0;font-size:18px}.muted{color:var(--muted);font-size:13px}
+.section-head{display:flex;align-items:center;justify-content:space-between;margin:30px 0 14px;border-bottom:2px solid #d7dfeb;padding-bottom:10px}.section-head h2{margin:0;font-size:22px}.section-head span{color:var(--red);font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:#fff;border-radius:10px;padding:18px;box-shadow:0 4px 16px #0f172a0b}.card h3{margin:10px 0;font-size:18px}.card p{color:var(--muted);line-height:1.5;font-size:14px}.empty{grid-column:1/-1;text-align:center;background:#fff;padding:30px;border-radius:10px;color:var(--muted)}
+footer{margin-top:45px;background:#101827;color:#fff;padding:30px 5%;text-align:center}footer strong{color:#ff6673}
+.modal{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;padding:16px;z-index:10}.panel{background:#fff;width:min(600px,100%);max-height:90vh;overflow:auto;border-radius:12px;padding:22px}.panel h2{margin-top:0}.panel label{display:block;font-weight:bold;margin:12px 0 5px}.panel input,.panel textarea,.panel select{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:6px;font:inherit}.panel textarea{min-height:95px}.rowbtn{display:flex;gap:9px;margin-top:15px;flex-wrap:wrap}.admin-item{border:1px solid #e2e8f0;padding:10px;border-radius:7px;margin-top:8px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.hero{min-height:280px}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}.top{font-size:12px}.wrap{margin:16px auto}nav a{padding:13px 12px}}
+</style>
+</head>
+<body>
+<div class="top"><span id="dateLine">GETSO MEDIA NEWS • Labarai na yau</span><span>Hausa | English • Najeriya da Duniya</span></div>
+<header>
+ <div class="brand"><div class="logo">GMN</div><div><h1>GETSO MEDIA NEWS</h1><small>GASKIYA • SAURI • AMANA</small></div></div>
+ <div class="actions"><button class="light" id="langBtn">English</button><button class="blue" id="adminBtn">Admin Dashboard</button></div>
+</header>
+<nav><a href="#home" data-ha="Gida" data-en="Home">Gida</a><a href="#nigeria" data-ha="Najeriya" data-en="Nigeria">Najeriya</a><a href="#world" data-ha="Duniya" data-en="World">Duniya</a><a href="#politics" data-ha="Siyasa" data-en="Politics">Siyasa</a><a href="#sports" data-ha="Wasanni" data-en="Sports">Wasanni</a><a href="#entertainment" data-ha="Nishaɗi" data-en="Entertainment">Nishaɗi</a></nav>
+<main class="wrap" id="home">
+ <div class="breaking"><strong id="breakingLabel">LABARI NA GAGGAWA</strong><span id="breakingText">Barka da zuwa GETSO MEDIA NEWS — dandalin labarai cikin Hausa da English.</span></div>
+ <div class="layout">
+  <article class="hero"><span class="tag" id="heroTag">BABBAN LABARI</span><h2 id="heroTitle">GETSO MEDIA NEWS ya fara aiki!</h2><p id="heroDesc">Muna kawo muku labarai cikin Hausa da English. Za a sabunta wannan shafi da labaran da editoci suka wallafa.</p></article>
+  <aside class="side"><div class="mini"><span class="tag">NAJERIYA</span><h3>Labaran Najeriya</h3><p class="muted">Sabbin abubuwan da ke faruwa a ƙasar nan.</p></div><div class="mini"><span class="tag" style="background:#1456a0">DUNIYA</span><h3>Labaran Duniya</h3><p class="muted">Manyan labarai daga sassan duniya.</p></div><div class="mini"><span class="tag">WASANNI</span><h3>Wasanni da nishaɗi</h3><p class="muted">Rahotanni da abubuwan da suka fi daukar hankali.</p></div></aside>
+ </div>
+ <div class="section-head"><h2 id="latestTitle">Sabbin Labarai</h2><span>GETSO MEDIA NEWS</span></div>
+ <section class="cards" id="newsList"><div class="empty" id="emptyMsg">Ba a wallafa labari ba tukuna. Yi amfani da Admin Dashboard domin saka labari na farko.</div></section>
+</main>
+<footer><strong>GETSO MEDIA NEWS</strong><p id="footerText">Gaskiya • Sauri • Amana</p><small>© <span id="year"></span> GETSO MEDIA NEWS. All rights reserved.</small></footer>
+
+<div class="modal" id="adminModal"><div class="panel">
+ <h2>Admin Dashboard</h2><p class="muted">Wannan sigar gwaji ce. Labaran da ka saka suna ajiye a wannan browser ɗin kawai.</p>
+ <div id="loginArea"><label>Admin password</label><input id="password" type="password" placeholder="Shigar da kalmar sirri"><div class="rowbtn"><button class="primary" id="loginBtn">Shiga</button><button class="light closeBtn">Rufe</button></div><p class="muted">Kalmar sirrin gwaji: <b>getso123</b> (ka canza ta kafin wallafa website a intanet).</p></div>
+ <div id="editorArea" hidden><label>News title / Kanun labari</label><input id="newsTitle" placeholder="Rubuta kanun labari">
+ <label>Category / Rukuni</label><select id="newsCategory"><option>Najeriya / Nigeria</option><option>Duniya / World</option><option>Siyasa / Politics</option><option>Wasanni / Sports</option><option>Nishaɗi / Entertainment</option></select>
+ <label>Language / Harshe</label><select id="newsLanguage"><option value="ha">Hausa</option><option value="en">English</option></select>
+ <label>News content / Cikakken labari</label><textarea id="newsBody" placeholder="Rubuta cikakken labari..."></textarea>
+ <div class="rowbtn"><button class="primary" id="publishBtn">Wallafa labari</button><button class="light" id="logoutBtn">Fita</button><button class="light closeBtn">Rufe</button></div>
+ <h3>Labaran da aka wallafa</h3><div id="adminNews"></div></div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id);let lang='ha',items=JSON.parse(localStorage.getItem('gmn_news')||'[]'),logged=false;
+$('year').textContent=new Date().getFullYear();$('dateLine').textContent='GETSO MEDIA NEWS • '+new Date().toLocaleDateString();
+function render(){const list=$('newsList');list.innerHTML='';if(!items.length){list.innerHTML='<div class="empty">'+(lang==='ha'?'Ba a wallafa labari ba tukuna. Yi amfani da Admin Dashboard domin saka labari na farko.':'No stories published yet. Use the Admin Dashboard to publish your first story.')+'</div>'}items.slice().reverse().forEach((n)=>{let c=document.createElement('article');c.className='card';let tag=document.createElement('span');tag.className='tag';tag.textContent=n.category;let h=document.createElement('h3');h.textContent=n.title;let p=document.createElement('p');p.textContent=n.body;let d=document.createElement('div');d.className='muted';d.textContent=n.date+' • '+n.language.toUpperCase();c.append(tag,h,p,d);list.append(c)});renderAdmin()}
+function renderAdmin(){let a=$('adminNews');a.innerHTML='';items.forEach((n,i)=>{let d=document.createElement('div');d.className='admin-item';let s=document.createElement('span');s.textContent=n.title;let b=document.createElement('button');b.className='light';b.textContent='Goge';b.onclick=()=>{items.splice(i,1);save()};d.append(s,b);a.append(d)})}
+function save(){localStorage.setItem('gmn_news',JSON.stringify(items));render()}
+$('langBtn').onclick=()=>{lang=lang==='ha'?'en':'ha';$('langBtn').textContent=lang==='ha'?'English':'Hausa';$('latestTitle').textContent=lang==='ha'?'Sabbin Labarai':'Latest News';$('breakingLabel').textContent=lang==='ha'?'LABARI NA GAGGAWA':'BREAKING NEWS';$('breakingText').textContent=lang==='ha'?'Barka da zuwa GETSO MEDIA NEWS — dandalin labarai cikin Hausa da English.':'Welcome to GETSO MEDIA NEWS — news in Hausa and English.';$('footerText').textContent=lang==='ha'?'Gaskiya • Sauri • Amana':'Truth • Speed • Trust';document.querySelectorAll('nav a').forEach(a=>a.textContent=a.dataset[lang]);render()};
+$('adminBtn').onclick=()=>{$('adminModal').style.display='flex';$('loginArea').hidden=logged;$('editorArea').hidden=!logged};
+document.querySelectorAll('.closeBtn').forEach(b=>b.onclick=()=>$('adminModal').style.display='none');
+$('loginBtn').onclick=()=>{if($('password').value==='getso123'){logged=true;$('loginArea').hidden=true;$('editorArea').hidden=false;renderAdmin()}else alert('Kalmar sirri ba daidai ba ce.')};
+$('publishBtn').onclick=()=>{let title=$('newsTitle').value.trim(),body=$('newsBody').value.trim();if(!title||!body){alert('Cika kanun labari da cikakken labari.');return}items.push({title,body,category:$('newsCategory').value,language:$('newsLanguage').value,date:new Date().toLocaleDateString()});$('newsTitle').value='';$('newsBody').value='';save();alert('An wallafa labarin a wannan browser.');};
+$('logoutBtn').onclick=()=>{logged=false;$('editorArea').hidden=true;$('loginArea').hidden=false;$('password').value=''};render();
+</script>
+</body></html>
